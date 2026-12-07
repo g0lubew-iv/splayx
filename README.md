@@ -32,7 +32,7 @@ The simulator does not aim to reproduce packet-level behavior or replace detaile
 Development installation:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/splayx.git
+git clone https://github.com/g0lubew-iv/splayx.git
 cd splayx
 
 pip install -e ".[dev]"
